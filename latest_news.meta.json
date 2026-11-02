@@ -1,8 +1,8 @@
 {
-  "header_date":   "2026-10-05",
-  "generated_utc": "2026-10-05T21:14:57Z",
-  "sha256":        "5784b42cf6535fbda07119117df3acd356e248a8dbadf49d62438a3d0b99f998",
-  "bytes":         33533,
+  "header_date":   "2026-11-02",
+  "generated_utc": "2026-11-02T22:22:17Z",
+  "sha256":        "aa121ce619dd80abe1d6c904a6379a21bf67820d1e19ce4222506ed1ee5e1a81",
+  "bytes":         34026,
   "articles":      12,
   "categories_empty":   0
 0,
@@ -12,6 +12,6 @@
 0,
   "headline_summary":   0
 0,
-  "run_id":        "37373962174",
-  "commit":        "423a0806ddb3e51e50ec4fdc1e5649547b6e0580"
+  "run_id":        "41536433927",
+  "commit":        "6d1738f3a20b489589f398f919a9bd173fffbccf"
 }
